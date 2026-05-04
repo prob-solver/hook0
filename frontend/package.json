@@ -58,7 +58,7 @@
     "party-js": "^2.2.0",
     "ramda": "^0.31.3",
     "swagger-ui": "^5.15.2",
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "vue": "^3.0.0",
     "vue-click-outside-element": "^3.1.2",
     "vue-codemirror": "^6.1.1",
